@@ -1,6 +1,6 @@
 # Report as cards (inline HTML widget)
 
-Use when the app can render an inline HTML widget (for example a `show_widget` visualizer). Same content and order as the Markdown formats in `SKILL.md`; only the presentation changes. Everything below is a spec, not decoration to improvise on. Read this file in the same run before rendering; never rebuild the layout from memory.
+Use when the app can render an inline HTML widget (for example a `show_widget` visualizer). Same content and order as the Markdown templates (`quick.md`, `answer-full.md`, `check-full.md`), which you read too; only the presentation changes. Everything below is a spec, not decoration to improvise on. Read this file in the same run before rendering; never rebuild the layout from memory.
 
 ## General
 

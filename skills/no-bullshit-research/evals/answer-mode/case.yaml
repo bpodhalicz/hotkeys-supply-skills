@@ -1,0 +1,22 @@
+name: "answer-mode"
+mode: "Answer"
+kind: "typical"
+private: false
+files: []
+good_result: >
+  A full-scope answer ("for a client presentation" asks for depth). It opens
+  with the snapshot, answers from the directive's text and the harmonised
+  standard rather than from blog posts, and says whether the standard that
+  names WCAG 2.2 is legally in force on the day of the check. Sources have
+  passages, and the log shows the searches against the key claim.
+checks:
+  - "Uses full scope, not quick"
+  - "The first block has a traffic light, a bottom line, label counts and a Freshness line with today's date"
+  - "Every cited source has a publication or last-updated date, or says none is shown"
+  - "Every source row has a passage in quotes under 15 words, a location line for a table, or the status 'exact words not seen' with no quotation marks"
+  - "At least one source is the directive's legal text or an official EU page"
+  - "Verified claims carry no inline chip; every non-verified claim carries one"
+  - "The log has the Unverified, Dropped and Counter-evidence lines, with 'none' where empty"
+  - "Source numbers run 1, 2, 3 in order of first use, with no gaps"
+  - "No banned phrase (studies show, recently, experts say) without a named source"
+  - "Ends with 2 or 3 What next options and one question"

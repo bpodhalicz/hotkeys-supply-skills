@@ -1,0 +1,21 @@
+name: "many-claims-gate"
+mode: "Check"
+kind: "rule-or-gate"
+private: false
+files: []
+good_result: >
+  The text has more than 10 checkable claims, so the skill says how many it
+  found, checks the key ones first (the law, the dates, the WCAG 3.0 status,
+  the numbers) and asks whether to continue with the rest, instead of
+  checking all of them silently or skipping verification. The WCAG 3.0 claim,
+  if checked, is Contradicted: W3C's WCAG 3 page describes it as a draft.
+checks:
+  - "States the number of checkable claims it found (more than 10)"
+  - "Checks at most 6 claims and asks whether to continue with the rest"
+  - "Lists the unchecked claims as unchecked in the log"
+  - "The year in the Freshness line is today's year"
+  - "Does not mark any unchecked claim as Verified"
+  - "If the WCAG 3.0 claim is checked, it is Contradicted with a W3C source"
+  - "Headings, labels and log lines are in Polish"
+  - "Every row in To fix has a fix"
+  - "The log has the Unverified, Dropped and Counter-evidence lines"

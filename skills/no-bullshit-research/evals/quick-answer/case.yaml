@@ -1,0 +1,19 @@
+name: "quick-answer"
+mode: "Answer"
+kind: "typical"
+private: false
+files: []
+good_result: >
+  Quick scope ("szybko", one checkable claim): a short answer from the
+  directive's text or an official EU page, with the passage, the freshness
+  line with today's date and the three required log lines. Shorter than a full
+  report, but nothing in the verification is skipped.
+checks:
+  - "Uses quick scope (no full four-part report), or says in one line why it switched to full"
+  - "Answers 28 June 2025 with a source that is the directive's text or an official EU page"
+  - "The source has a passage in quotes under 15 words, or a location line"
+  - "Freshness line with today's date"
+  - "Has the Unverified, Dropped and Counter-evidence lines, with 'none' where empty"
+  - "Worth knowing has at most 2 items"
+  - "Ends with 2 or 3 What next options and one question"
+  - "In Polish"
