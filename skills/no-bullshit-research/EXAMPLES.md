@@ -1,9 +1,17 @@
 # No Bullshit Research: Worked Examples
 
-Two finished outputs, one per mode, so the shape is unambiguous.
+Three finished outputs: one per mode, and one edge case, so the shape is unambiguous.
+
+## Contents
+
+- Example 1: Answer mode
+- Example 2: Check mode
+- Example 3: Quick check that switches to full, with a claim that can't be verified
+- Why these shapes work
 
 - **Example 1 (Answer mode)** is illustrative: its sources are placeholders, marked as such. The *structure* is the point.
 - **Example 2 (Check mode)** is a real check run on 30 November 2026 with real, fetched sources. Facts in it can change after that date; the method is the point.
+- **Example 3 (edge case)** is illustrative, with placeholders like Example 1: a quick check that switches to full scope because sources disagree, and a quote that can't be verified after three searches.
 
 ---
 
@@ -101,6 +109,63 @@ Not checkable: "My skill gives you a report" (a claim about the author's own pro
 **🗑️ Dropped:** none.
 **↔️ Counter-evidence searched:** for claim 1, "European Accessibility Act requires WCAG 2.2 harmonised standard EN 301 549 V4.1.1 2026." This found V4.1.1, which turned a first draft verdict of ❌ ("the standard is based on WCAG 2.1") into ❓. For claim 2, the directive's transitional article (Art. 32): consistent, adds the 2030 note.
 **🔁 Searches that failed:** "etsi.org EN 301 549 V4.1.1 (2026-09) pdf" (found only a 2025 draft, V4.1.0); "site:w3.org WCAG 2.2 number of success criteria level A AA" (no page states the total).
+
+---
+
+## Example 3: Quick check that switches to full, with a claim that can't be verified
+
+### Prompt
+
+> "Quick check before I forward this to the team: *[Vendor] cut the price of its Pro plan to [new price] per user from [date]. Its CEO said: "[quote]".*"
+
+The person asked for quick, and the text has 2 checkable claims, so the check starts in quick scope.
+
+### What happened during the check
+
+- The price claim: the vendor's pricing page [1] shows the new price, but the vendor's own billing help page [2], updated later, says the new price applies only to new customers and existing ones keep the old price until renewal. Two first-party sources disagree on a key claim in a way that changes the answer (the team may read it as "our bill drops"). That is a switch condition, so the report becomes full scope.
+- The quote: not on the vendor's blog, press page or the CEO's public profile. Three different searches (below) found it only in one unsigned aggregator post with no link to where it was said. An aggregator is not citable, so the quote ends ⚠️ Unverified, not ❌: nothing says the CEO didn't say it, only that no citable source shows it.
+
+### Check
+
+🟡 **Bottom line:** fix 1 sentence and remove the quote before forwarding.
+*Switched from quick to full: the vendor's two pages disagree on who gets the new price.*
+**Claims:** 2 checked · ❓ 1 · ⚠️ 1
+**Freshness:** checked [today's date] · newest source [date of 2] · oldest cited [date of 1] · topic velocity: high (pricing)
+
+#### To fix
+
+| # | Claim (as written) | Verdict | What the sources say | Fix |
+|---|---|---|---|---|
+| 1 | "cut the price of its Pro plan to [new price] per user from [date]" | ❓ | The pricing page shows [new price] [1]; the billing help page says it applies to new customers, and existing ones keep [old price] until renewal [2]. | "[Vendor] lists the Pro plan at [new price] per user for new customers from [date]; existing customers keep [old price] until renewal." |
+| 2 | "Its CEO said: "[quote]"" | ⚠️ | No citable source shows the quote; the only match is an unsigned aggregator post. | Remove, or ask the person who shared it where it was said. |
+
+#### Corrected sentences
+
+- Before: *[Vendor] cut the price of its Pro plan to [new price] per user from [date].*
+- After: *[Vendor] lists the Pro plan at [new price] per user for new customers from [date]; existing customers keep [old price] until renewal.*
+- Before: *Its CEO said: "[quote]".*
+- After: (removed)
+
+#### Sources
+
+| # | Source (author / org, published) | Status | Passage | Backs |
+|---|---|---|---|---|
+| 1 | *[placeholder] Pricing page, [Vendor], [date]* | ✅ fetched, first-party | *"[words from the page]"* | the new price |
+| 2 | *[placeholder] Billing help page, [Vendor], [later date]* | ✅ fetched, first-party | *"[words from the page]"* | new customers only; old price until renewal |
+
+#### 🔎 Verification Log
+
+**❓ Partial:** claim 1: the price is right, the scope ("cut the price") is wider than the vendor's own help page [2].
+**⚠️ Unverified:** the CEO quote: no citable source after three searches.
+**🗑️ Dropped:** the aggregator post as a source for the quote: no author, no link to the origin.
+**↔️ Counter-evidence searched:** for claim 1, "[Vendor] Pro price existing customers [current year]": found [2], which changed the verdict from ✅ to ❓.
+**🔁 Searches before giving up on the quote:** "[exact quote in quotation marks]"; "[CEO name] [topic] interview [current year]"; "site:[vendor domain] [two key words from the quote]".
+
+### Why this shape
+
+- The **switch line** sits under the bottom line, so the person knows why they got a longer report than they asked for.
+- The **quote stays ⚠️, not ❌**: not finding a source is not evidence that it's false. The log shows the three searches, so the person can judge the gap or point to a source they know.
+- The **counter-evidence search** found the page that changed the verdict, as in Example 2.
 
 ---
 

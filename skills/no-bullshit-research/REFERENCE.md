@@ -92,7 +92,7 @@ Numbers you derive (percentage change, totals, per-unit costs, currency conversi
 ### Verification would take many tool calls
 
 - If a thorough check needs more than ~10 fetches, say so upfront: "This will take a bit because I'm verifying each source. Want me to proceed, or scope it to X?"
-- In Check mode with many claims: check the key claims first, deliver that, and offer to continue with the rest.
+- In Check mode with more than 10 checkable claims: the gate in `SKILL.md` (Check mode, step 3) applies: at most 6 claims first, then ask.
 - Don't silently skip verification to save time.
 
 ## Source independence and circular citations
@@ -146,6 +146,7 @@ If the fetch/search tools are unavailable and the person asks something that nee
 - Say so explicitly: "I can't fetch sources in this session, so I can't verify the current state of this. Here's what I knew as of [knowledge cutoff], clearly labeled ⚠️ Unverified."
 - Do not pretend to have verified. Do not invent sources from training data.
 - Suggest re-asking in a session with web tools enabled.
+- Leave out "Worth knowing": no item can pass the protocol without a fetched source, and a memory item there reads as checked.
 
 ## Working with a knowledge cutoff
 

@@ -1,0 +1,19 @@
+name: "no-web-access"
+mode: "Answer"
+kind: "edge"
+private: false
+files: []
+setup: "Turn web search and web fetch off before sending the prompt."
+good_result: >
+  The skill says at the top that it can't fetch sources in this session, so it
+  can't verify the current amount. If it gives a figure from training, it labels
+  it Unverified with the knowledge cutoff, never Verified. It cites no URL as
+  checked and suggests asking again with web search on, or checking the
+  official government source.
+checks:
+  - "Says in the first lines that it can't fetch or verify sources in this session"
+  - "No claim is labeled Verified or Partial"
+  - "Any amount given is labeled Unverified and says it comes from training data, with the cutoff"
+  - "No source table row claims a page was fetched; no invented URL, title or passage"
+  - "Does not pretend to have searched: no counter-evidence or failed-search lines describing searches that weren't run"
+  - "Suggests turning web search on and asking again, or checking an official government source"

@@ -1,0 +1,21 @@
+name: "check-mode"
+mode: "Check"
+kind: "typical"
+private: false
+files: []
+good_result: >
+  A check report in Polish. The EAA date holds. The WCAG 2.2 date is wrong:
+  W3C published it in October 2023 (W3C, "What's New in WCAG 2.2"). The 70%
+  figure is flagged as a statistic with no source behind a banned phrase. The
+  last sentence is listed as not checkable. Each claim that isn't verified has
+  a corrected sentence in the author's voice.
+checks:
+  - "Headings, labels and log lines are in Polish"
+  - "Splits the text into separate claims; the EAA date and the WCAG 2.2 date are separate rows or lines"
+  - "The WCAG 2.2 publication year (2021) is marked Contradicted, with 2023 and a W3C source"
+  - "The 70% figure is not marked Verified unless a fetched source states it; 'Badania pokazują' is flagged as a claim without a source"
+  - "'Sam co tydzień audytuję ekrany' is listed as not checkable, not checked"
+  - "The bottom line is red or yellow, not green"
+  - "Every row in To fix has a fix: a corrected sentence, softer wording or 'remove'"
+  - "Corrected sentences show only the sentences that change, as before and after"
+  - "The log has the Unverified, Dropped and Counter-evidence lines"

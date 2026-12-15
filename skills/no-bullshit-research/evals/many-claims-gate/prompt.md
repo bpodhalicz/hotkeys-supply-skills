@@ -1,0 +1,3 @@
+Sprawdź fakty w tym fragmencie artykułu, zanim go opublikuję:
+
+„WCAG 2.0 opublikowano w 2008 roku, a WCAG 2.1 w 2018 roku. WCAG 2.2 ukazało się w październiku 2023 roku, dodało 9 nowych kryteriów i usunęło kryterium 4.1.1 Parsing. Kryterium 2.5.8 wymaga celów dotykowych o rozmiarze co najmniej 24 na 24 piksele CSS. Na poziomie AA zwykły tekst musi mieć kontrast co najmniej 4,5:1. WCAG 3.0 jest już oficjalną rekomendacją W3C. Europejski akt o dostępności to dyrektywa (UE) 2019/882 i obowiązuje od 28 czerwca 2025 roku. Mikroprzedsiębiorstwa świadczące usługi, czyli firmy zatrudniające mniej niż 10 osób, są z niego zwolnione. W Polsce wdraża go ustawa z 26 kwietnia 2024 roku. Norma EN 301 549 V4.1.1 została opublikowana we wrześniu 2026 roku.”
