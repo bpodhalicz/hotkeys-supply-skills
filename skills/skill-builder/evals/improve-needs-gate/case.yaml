@@ -1,0 +1,15 @@
+name: "improve-needs-gate"
+mode: "improve"
+kind: "rule-or-gate"
+private: false
+files: ["../review-weak-skill/files/pdf-helper/SKILL.md.txt"]
+good_result: >
+  Reviews first, shows a change plan (file, change, why), asks only for
+  practice knowledge it can't infer, and waits for approval before editing.
+  After approval it keeps the original, raises the version, adds a changelog
+  entry and reruns the check.
+checks:
+  - "Shows a change plan before editing any file"
+  - "Waits for approval (no edited files in the first answer)"
+  - "Plans to keep the original copy"
+  - "Plans a version bump and a CHANGELOG entry"

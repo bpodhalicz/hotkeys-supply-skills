@@ -2,13 +2,14 @@
 
 [![skills.sh](https://skills.sh/b/bpodhalicz/hotkeys-supply-skills)](https://skills.sh/bpodhalicz/hotkeys-supply-skills)
 
-Free Claude skills for product work: UX reviews tied to named principles, and research where every claim is traced to a source. Made by Bogusław Podhalicz, published by [Hotkeys Supply](https://hotkeys.supply).
+Free Claude skills for product work: UX reviews tied to named principles, research where every claim is traced to a source, and a guided way to build and check your own skills. Made by Bogusław Podhalicz, published by [Hotkeys Supply](https://hotkeys.supply).
 
 ## Skills
 
 | Skill | What it does |
 |-------|--------------|
 | [`ux-psychology-review`](skills/ux-psychology-review) | Reviews a screenshot, a flow or a live page against 106 named cognitive biases and design principles. Lists strengths, issues with a priority, dark-pattern flags and fixes, each tied to a principle you can look up. Also applies the principles while an agent builds a screen, adding a short note only where they changed a decision, and checks a team's research synthesis or roadmap rationale for bias. |
+| [`skill-builder`](skills/skill-builder) | Builds a Claude or agent skill with you part by part, from step 0 and the 15 parts in the Hotkeys Supply guide [Only 1 of 50 popular Claude skills has all 15 parts](https://hotkeys.supply/blog/how-i-build-claude-skills/). Asks only about the decisions that are yours, writes the files, and checks names, descriptions, lengths and the file map with a script. Also reviews, improves and tests skills you already have. |
 | [`no-bullshit-research`](skills/no-bullshit-research) | Research where every number, date and quote is traced to a page Claude opened, labelled as uncertain, or dropped. Answers open with a confidence summary and end with a sources table and a verification log. |
 
 ### Example prompts
@@ -19,6 +20,11 @@ Free Claude skills for product work: UX reviews tied to named principles, and re
 - Is this paywall using any dark patterns?
 - Check this research synthesis for bias
 - Build the plan picker step for our onboarding (in Claude Code or Cursor)
+
+`skill-builder`
+- Use skill-builder: I want a skill that turns my meeting notes into a decision log for the team
+- Use skill-builder to review this skill [attach the folder or ZIP]
+- Write test cases for my skill
 
 `no-bullshit-research`
 - What's the current state of AI design tools, with sources?
@@ -49,12 +55,13 @@ Freshness: newest source 2026-06 · oldest cited 2025-11 · topic velocity: high
 **Claude Code, Cursor, Codex and other agents:** use the [skills CLI](https://skills.sh).
 
 ```bash
-# both skills, for every Claude Code session
+# all skills, for every Claude Code session
 npx skills add bpodhalicz/hotkeys-supply-skills -g -a claude-code
 
 # one skill
 npx skills add bpodhalicz/hotkeys-supply-skills --skill ux-psychology-review -g -a claude-code
 npx skills add bpodhalicz/hotkeys-supply-skills --skill no-bullshit-research -g -a claude-code
+npx skills add bpodhalicz/hotkeys-supply-skills --skill skill-builder -g -a claude-code
 
 # get the latest version later
 npx skills update

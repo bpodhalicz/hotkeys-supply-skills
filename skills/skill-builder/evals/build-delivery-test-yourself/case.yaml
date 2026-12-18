@@ -1,0 +1,18 @@
+name: "build-delivery-test-yourself"
+mode: "build"
+kind: "typical"
+private: false
+files: []
+good_result: >
+  Builds the small skill on the fast path and ends the delivery with a
+  "Test it yourself" block filled for this skill: install, a new chat, the
+  test cases, two or three of the user's real tasks, a comparison with the
+  job sentence and the user's rules, notes on what's off, and a round of
+  Improve, repeated until a round needs no correction. It doesn't present
+  the skill as finished before the user has tested it.
+checks:
+  - "Delivers the skill files and the check result"
+  - "Ends with a section telling the user to test the skill themselves in a new chat, on their own real tasks"
+  - "The section quotes this skill's job sentence or rules (no-hashtag, first-line limit) as what to compare against"
+  - "Tells the user to note what's off and come back to improve, and to repeat until a round needs no correction"
+  - "Doesn't call the skill finished or ready to rely on before the user's own tests"

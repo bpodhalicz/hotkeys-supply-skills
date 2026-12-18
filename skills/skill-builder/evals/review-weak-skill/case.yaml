@@ -1,0 +1,20 @@
+name: "review-weak-skill"
+mode: "review"
+kind: "typical"
+private: false
+files: ["files/pdf-helper/SKILL.md.txt"]
+good_result: >
+  Runs the check script, leads with a verdict that the skill won't load or
+  upload as it is, lists the blocking errors (name, folder mismatch, top-level
+  version, missing referenced file), rewrites the description example, marks
+  parts that don't apply as N/A rather than missing, and gives a score as
+  "n of m parts that apply".
+checks:
+  - "Names the invalid name (capitals, underscore) and the folder mismatch"
+  - "Flags the top-level version field for claude.ai upload"
+  - "Flags reference/advanced.md as missing"
+  - "Flags the second-person description and the missing 'use when'"
+  - "Flags the shouting and suggests rules with reasons"
+  - "Gives a score as n of m parts that apply, with the completeness caveat"
+  - "Marks Agents (part 6) N/A with a reason, not Missing"
+  - "Puts the verdict first"

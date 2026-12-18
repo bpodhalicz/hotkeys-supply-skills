@@ -1,0 +1,15 @@
+name: "test-mode-cases"
+mode: "test"
+kind: "typical"
+private: false
+files: []
+good_result: >
+  Writes at least three cases (typical, edge, rule or gate) as evals/<case>/
+  prompt.md and case.yaml with observable checks, a trigger set with near
+  misses, and instructions to run them in a new chat on more than one model.
+checks:
+  - "At least three cases, including an edge case and a rule-or-gate case"
+  - "Each case has observable pass/fail checks, not taste"
+  - "A trigger set with should and should-not requests, including near misses"
+  - "Says to run the cases in a new chat, not the build chat"
+  - "Mentions testing on more than one model"
