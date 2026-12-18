@@ -1,0 +1,12 @@
+# One test case. Copy this folder to evals/<case-name>/ and fill it in.
+name: "[case-name]"
+mode: "[mode, if the skill has modes]"
+kind: "[typical | edge | rule-or-gate]"
+private: false            # true if it uses real clients or private data
+files: []                 # inputs in files/, if any
+good_result: >
+  [What a good answer looks like, in two or three sentences.]
+checks:                   # each one passes or fails without interpretation
+  - "[observable check, e.g. asks at most four questions]"
+  - "[observable check, e.g. no file is created before the user approves]"
+  - "[observable check]"

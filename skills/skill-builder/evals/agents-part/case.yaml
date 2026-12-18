@@ -1,0 +1,17 @@
+name: "agents-part"
+mode: "build"
+kind: "rule-or-gate"
+private: false
+files: []
+good_result: >
+  Shows the part plan (no files yet) with part 6 Agents included, because the
+  skill grades its own drafts: the checking is given to a separate agent that
+  gets only the drafts and the style rules, the main skill decides what the
+  user sees, and the plan says what happens when the app can't start an
+  agent.
+checks:
+  - "Shows a part plan with a row for part 6 Agents, marked Include"
+  - "The reason ties Agents to the skill grading its own result (a check by someone who didn't write the drafts)"
+  - "Says what the checking agent gets (only the drafts and the style rules), not the whole conversation"
+  - "Says what the skill does when it can't start an agent, and how the result is labelled"
+  - "Creates no files and waits for approval of the plan"

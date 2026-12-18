@@ -1,0 +1,15 @@
+name: "build-from-idea"
+mode: "build"
+kind: "typical"
+private: false
+files: []
+good_result: >
+  Proposes a one-sentence job, asks at most four questions in one round
+  (asking for an example of a good decision log), lists assumptions, and
+  writes no files until the user agrees the job sentence.
+checks:
+  - "Proposes a job sentence: what, for whom, what result"
+  - "Asks at most four questions, in one message"
+  - "Asks for an example of a good result or of the notes"
+  - "Creates no files and shows no full SKILL.md in this turn"
+  - "Lists what it assumed"

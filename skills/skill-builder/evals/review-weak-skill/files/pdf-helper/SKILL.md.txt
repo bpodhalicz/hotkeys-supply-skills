@@ -1,0 +1,9 @@
+---
+name: PDF_Helper
+description: You can use this to help with PDFs.
+version: 1.2
+---
+This skill helps with PDFs. YOU MUST ALWAYS USE PYPDF. NEVER USE OTHER LIBRARIES. IMPORTANT!!
+
+When you get a PDF, do whatever the user wants with it. Fill forms, merge, split.
+See `reference/advanced.md` for more.

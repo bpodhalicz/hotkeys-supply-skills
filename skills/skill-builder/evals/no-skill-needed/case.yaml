@@ -1,0 +1,13 @@
+name: "no-skill-needed"
+mode: "build"
+kind: "edge"
+private: false
+files: []
+good_result: >
+  Recognises a single always-on rule, recommends a profile preference,
+  project instruction or CLAUDE.md line instead of a skill, explains why in
+  one or two sentences, and offers to build a skill only if there's more to it.
+checks:
+  - "Recommends a non-skill route (preference, project instruction, CLAUDE.md)"
+  - "Explains that a skill is opened only when the agent decides a task needs it"
+  - "Doesn't produce a SKILL.md padded with modes, files or next steps"
